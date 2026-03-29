@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+.ruff_cache/
+log/
+files_converted/
+*.spec
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test files
+test_excel.xlsx
+test_word.docx
+test_*.py
+
+# Build artifacts
+*.exe
+icon.ico
